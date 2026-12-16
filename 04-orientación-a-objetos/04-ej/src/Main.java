@@ -10,9 +10,5 @@ public class Main {
         mod2.sumarDescargas(150);
         mod.mostrarFicha();
         mod2.mostrarFicha();
-
-        // Pregunta:
-        // Porque el this apunta al valor de cada objeto.
-        // Porque están dentro de la clase.
     }
 }
