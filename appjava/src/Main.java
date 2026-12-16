@@ -2,14 +2,8 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
-        User user = new User();
-        user.name = "Nicolas";
-
-        User user2 = new User();
-        user2.name = "Felipe";
-
-        System.out.println(user.id);
-        System.out.println(user2.id);
+        User user = new User("Nicolas");
+        User user2 = new User("Felipe");
 
         user.saludar();
         user2.saludar();
