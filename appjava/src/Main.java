@@ -10,5 +10,8 @@ public class Main {
 
         System.out.println(user.id);
         System.out.println(user2.id);
+
+        user.saludar();
+        user2.saludar();
     }
 }
