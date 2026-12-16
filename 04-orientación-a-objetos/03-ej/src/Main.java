@@ -1,19 +1,26 @@
 public class Main {
     public static void main(String[] args) {
-        Mod mod = new Mod("DGTF", "1.2.1");
-        Mod mod2 = new Mod("PT", "1.4.0");
-//        Mod mod3 = new Mod(); // yo creo que dará error V efectivamente
-
-//        System.out.println(mod.nombre + " " + mod.descargas + " " + mod.loader);
-//        System.out.println(mod2.nombre + " " + mod2.descargas + " " + mod2.loader);
+        Mod mod = new Mod();
+        mod.nombre = "DGTF";
+        mod.descargas = 50;
+        mod.loader = "Forge";
+        mod.version = "1.2.0";
+        Mod mod2 = new Mod();
+        mod2.nombre = "PT";
+        mod2.descargas = 100;
+        mod2.loader = "Forge";
+        mod2.version = "1.4.0";
+        Mod mod3 = new Mod();
 
         mod.mostrarFicha();
         mod2.mostrarFicha();
-
-        mod.sumarDescargas(150);
-        mod2.sumarDescargas(260);
-
+        mod.sumarDescargas(100);
+        mod2.sumarDescargas(150);
         mod.mostrarFicha();
         mod2.mostrarFicha();
+
+        // Pregunta:
+        // Porque el this apunta al valor de cada objeto.
+        // Porque están dentro de la clase.
     }
 }

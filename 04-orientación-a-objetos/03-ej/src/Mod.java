@@ -4,11 +4,6 @@ class Mod {
     String loader = "Forge";
     int descargas = 0;
 
-    Mod(String nombre, String version) {
-        this.nombre = nombre;
-        this.version = version;
-    }
-
     public void mostrarFicha() {
         System.out.println(this.nombre + " v" + this.version + " [" + this.loader + "] - " + this.descargas);
     }
