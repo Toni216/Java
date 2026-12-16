@@ -36,11 +36,11 @@ public class Main {
         System.out.println(Arrays.toString(numeros));
     }
 
-    static void duplicar(int numero) { // yo creo que esto simplemente multiplicará el mismo número y no cambiará
+    static void duplicar(int numero) { // esto simplemente multiplica el mismo número y no cambia
         numero *= 2;
     }
 
-    static void duplicarTodos(int[] numeros) { // esto al apuntar a otro sitio si que cambia.
+    static void duplicarTodos(int[] numeros) { // esto apunta a la dirección de cada puesto en el array, por lo que irá cambiando cada vez que se multiplique
         for (int i = 0; i < numeros.length; i++) {
             numeros[i] *= 2;
         }

@@ -15,7 +15,8 @@ public class Main {
     public static void main(String[] args) {
         System.out.println(area(2));
         System.out.println(area(2, 3));
-        System.out.println(area(5.0)); // creo que la única forma es especificando aquí.
+        System.out.println(areaCirculo(5.0));
+        System.out.println(copia(2));
 
     }
 
@@ -25,8 +26,18 @@ public class Main {
     static int area(int base, int altura) {
         return base * altura;
     }
-    static double area(double radio) {
+    static double areaCirculo(double radio) {
         return Math.PI * Math.pow(radio, 2);
     }
-    // No sé como, me haría falta una explicación.
+    // Bonus
+    // No se puede hacer, hay que cambiar el nombre.
+
+    static int copia(int hola) {
+        return hola;
+    }
+
+    static double copia(double adios) {
+        return adios;
+    }
+    // no se puede saber a cual llamas!!
 }
