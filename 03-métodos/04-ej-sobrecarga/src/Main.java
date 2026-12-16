@@ -13,18 +13,20 @@
  */
 public class Main {
     public static void main(String[] args) {
-        area(2);
-        area(2, 3);
-        area(5);
+        System.out.println(area(2));
+        System.out.println(area(2, 3));
+        System.out.println(area(5.0)); // creo que la única forma es especificando aquí.
+
     }
 
-    static void area(int lado) {
-        System.out.println(lado * lado);
+    static int area(int lado) {
+        return lado * lado;
     }
-    static void area(int base, int altura) {
-        System.out.println(base * altura);
+    static int area(int base, int altura) {
+        return base * altura;
     }
-    static void area(double radio) {
-        System.out.println(Math.PI * Math.pow(radio, 2));
+    static double area(double radio) {
+        return Math.PI * Math.pow(radio, 2);
     }
+    // No sé como, me haría falta una explicación.
 }
